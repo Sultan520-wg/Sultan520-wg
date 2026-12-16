@@ -1,6 +1,6 @@
 # Hoi, ik ben Sultan
 
-Ik studeer ICT aan Firda in Sneek. Ik maak webapplicaties en mobiele apps en werk graag aan projecten waarin sport en software samenkomen.
+Ik studeer Software aan Firda in Sneek. Ik maak webapplicaties en mobiele apps en werk graag aan projecten waarin sport en software samenkomen.
 
 ## Uitgelicht
 
