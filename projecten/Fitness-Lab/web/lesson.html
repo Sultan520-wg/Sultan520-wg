@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SportScan Lab</title>
+    <link rel="stylesheet" href="lab.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home" dir="ltr"
+        ><i>✧</i> SportScan <em>Lab</em></a
+      >
+      <nav></nav>
+      <select id="lang" aria-label="Taal / اللغة">
+        <option value="nl">NL</option>
+        <option value="ar">العربية</option>
+      </select>
+    </header>
+    <main id="home">
+      <div class="hero">
+        <div id="art"></div>
+        <video
+          hidden
+          muted
+          loop
+          playsinline
+          preload="none"
+          poster="knee.png"
+        ></video
+        ><button hidden id="play"></button>
+        <div class="copy"></div>
+      </div>
+      <div class="cards"></div>
+    </main>
+    <main id="scan" hidden>
+      <h1 id="question"></h1>
+      <p id="intro"></p>
+      <section>
+        <svg
+          width="66"
+          height="66"
+          viewBox="0 0 64 64"
+          fill="none"
+          stroke="#315eec"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        >
+          <rect width="64" height="64" rx="20" fill="#ecf1ff" stroke="none" />
+          <rect x="14" y="16" width="36" height="32" rx="6" />
+          <circle cx="25" cy="26" r="3" />
+          <path d="M15 42l10-8 7 6 9-12 9 10" />
+        </svg>
+        <input type="file" multiple accept="image/*" hidden /><button
+          id="pick"
+        ></button>
+        <p></p>
+      </section>
+      <div id="results" aria-live="polite"></div>
+      <footer class="row"><span></span></footer>
+    </main>
+    <aside id="report" hidden>
+      <h2></h2>
+      <textarea rows="4"></textarea
+      ><input type="file" accept=".txt,text/plain" />
+      <div id="matches"></div>
+    </aside>
+    <main id="atlas" hidden></main>
+    <main id="rehab" hidden></main>
+    <script type="module" src="images.js"></script>
+    <script type="module" src="lab.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Bedankt!</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background-color: #1a4175;
+        color: white;
+        text-align: center;
+        padding-top: 100px;
+      }
+      .card {
+        background: white;
+        color: black;
+        padding: 40px;
+        border-radius: 15px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Bedankt, {{ naam }}!</h1>
+      <p>Je gegevens zijn goed ontvangen.</p>
+      <p>
+        Wij nemen zo snel mogelijk contact met je op over de hulp in jouw regio.
+      </p>
+      <br />
+      <a
+        href="/vraag/1/"
+        class="next-button"
+        style="
+          text-decoration: none;
+          background: green;
+          color: white;
+          padding: 10px 20px;
+          border-radius: 5px;
+        "
+        >Terug naar het begin</a
+      >
+    </div>
+  </body>
+</html>

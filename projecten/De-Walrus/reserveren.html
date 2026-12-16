@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Reserveren - De Walrus</title>
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+            <button onclick="location.href='index.html'">Home🏠</button>
+            <button onclick="location.href='over.html'">Over ons🙋‍♂️</button>
+            <button onclick="location.href='reserveren.html'">Reserveren🤳</button>
+            <button onclick="location.href='contact.html'">Contact📞</button>
+            <button onclick="location.href='menu.php'">Menu🍱🍔</button>
+            <button onclick="location.href = ' Arrangementen.html '"> Arrangementen⛵
+                <button onclick="location.href = 'Werken Bij Ons.html'"> Werken👨‍🍳 </button>
+                <button onclick="location.href = 'zakelijk.html'">Zakelijk👔</button>
+        </nav>
+        <a href="index.html">
+            <img src="img/Mistinguett.jpg" alt="restaurant logo" width="60" height="60">
+        </a>
+
+
+        <meta charset="UTF-8">
+        <title>Reserveren - Restaurant De Walrus</title>
+        <link rel="stylesheet" href="style.css">
+
+
+    </header>
+
+
+
+    <body>
+        <style>
+            #bedankt {
+                display: none;
+                color: green;
+                font-weight: bold;
+                margin-top: 10px;
+            }
+
+            form:valid+#bedankt {
+                display: block;
+            }
+
+            form:invalid button {
+                opacity: 0.5;
+                pointer-events: none;
+                cursor: not-allowed;
+            }
+        </style>
+
+
+
+
+        <section class="reserveren">
+            <h1>Reserveren</h1>
+
+            <form method="post" action="opslaan_reserveren.php">
+                <label>Naam</label>
+                <input name="naam" type="text" placeholder="Uw naam" required>
+
+                <label>Email</label>
+                <input name="email" type="email" placeholder="Uw email" required>
+
+                <label>Aantal personen</label>
+                <input name="aantal_personen" type="number" placeholder="Bijv. 4" required>
+
+                <label>Datum</label>
+                <p>uw kunt reserveren tot het eind van het jaar</p>
+                <input name="datum" type="date" id="datum" name="datum" min="20000000000" max="20000000000" required>
+
+                <label>Tijd</label>
+                <p>uw kunt tussen 11:00 en 00:00 reserveren</p>
+                <input type="time" id="reservering" name="tijd" min="11:00" max="00:00" required>
+
+                <button type="submit">Reserveer nu</button>
+            </form>
+            <div id="bedankt">✅ Alles is ingevuld! Klik op de knop om te verzenden.</div>
+
+        </section>
+
+    </body>
+
+</html>
+</body>
+
+</html>

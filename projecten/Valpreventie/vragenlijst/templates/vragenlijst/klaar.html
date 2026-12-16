@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Jouw Resultaat</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #154273;
+        color: white;
+        text-align: center;
+        padding-top: 100px;
+      }
+      .result-card {
+        background: white;
+        color: black;
+        padding: 40px;
+        border-radius: 15px;
+        display: inline-block;
+        box-shadow: 0 10px 25px rgb(0, 0, 0);
+      }
+      .score {
+        font-size: 48px;
+        font-weight: bold;
+        color: #154273;
+        margin: 20px 0;
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #39870c;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="result-card">
+      <h1>Bedankt voor het invullen!</h1>
+      <p>Jouw totale score is:</p>
+      <div class="score">{{ score }}</div>
+      <h2>{{ uitslag }}</h2>
+      <a href="/vraag/1/" class="btn">Doe de test opnieuw</a>
+
+      {% if uitslag != "Geen zorgen." %}
+      <div
+        style="
+          margin-top: 30px;
+          background: #ffffff;
+          padding: 20px;
+          border-radius: 10px;
+          color: #000000;
+        "
+      >
+        <h3>Laat je gegevens achter voor hulp</h3>
+        <form action="/contact-versturen/" method="post">
+          {% csrf_token %}
+          <p>
+            <label>Naam:</label><br />
+            <input
+              type="text"
+              name="naam"
+              required
+              style="width: 100%; padding: 8px"
+            />
+          </p>
+          <p>
+            <label>Locatie (stad/wijk):</label><br />
+            <input
+              type="text"
+              name="locatie"
+              required
+              style="width: 100%; padding: 8px"
+            />
+          </p>
+          <p>
+            <label>E-mail of Telefoon:</label><br />
+            <input
+              type="text"
+              name="contact"
+              required
+              style="width: 100%; padding: 8px"
+            />
+          </p>
+          <button type="submit" class="next-button">
+            Verstuur mijn gegevens
+          </button>
+        </form>
+      </div>
+      {% endif %}
+    </div>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+Open Knee(s) by Open Knee(s) Development Team. CC BY-SA 3.0 Unported.
+https://simtk.org/svn/openknee/license.txt
+https://simtk.org/svn/openknee/oks/oks001/dat/Geometry/
+https://creativecommons.org/licenses/by-sa/3.0/
+Specimen oks001. STL surfaces renamed by tissue code. Rendered with smooth normals and educational colours. Knee poster under the same license. No simulated tear geometry.
+
+BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan.
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/HEAD/assets/BodyParts3D_data/stl
+Numeric files correspond to FMA identifiers. Converted from OBJ by the source repository. Same licence for these assets.
+
+Three.js MIT: three-license.txt

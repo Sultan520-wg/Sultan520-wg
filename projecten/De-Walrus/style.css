@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: rgb(187, 157, 103);
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+
+nav button {
+    all: unset;
+
+    padding: 10px 20px;
+    background-color: #5a3e1b;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 10px;
+}
+
+nav button:hover {
+    background-color: #7a5325;
+    transform: scale(1.05);
+}
+
+
+.hero {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 20px;
+}
+
+
+.restaurant {
+    position: absolute;
+    transform: translateX(-5.5rem) translateY(1.5rem);
+}
+
+
+.reserveren {
+    max-width: 600px;
+    margin: 5rem auto;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    color: #2e1c0f;
+}
+
+.reserveren h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #3b2a1a;
+}
+
+
+.reserveren form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reserveren label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.reserveren input,
+.reserveren select,
+.reserveren textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #5a3e1b;
+    background-color: #f7f0e6;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.reserveren input:focus,
+.reserveren textarea:focus {
+    border-color: #7a5325;
+    background-color: #fff;
+}
+
+.reserveren button {
+    padding: 12px;
+    background-color: #5a3e1b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.reserveren button:hover {
+    background-color: #7a5325;
+    transform: scale(1.05);
+}
+
+
+.contact {
+    max-width: 700px;
+    margin: 5rem auto;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    color: #2e1c0f;
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #3b2a1a;
+}
+
+.contact-info {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #5a3e1b;
+    background-color: #f7f0e6;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #7a5325;
+    background-color: #fff;
+}
+
+
+.contact button {
+    padding: 12px;
+    background-color: #5a3e1b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.contact button:hover {
+    background-color: #7a5325;
+    transform: scale(1.05);
+}
+
+
+.contact {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #5a3e1b;
+}
+
+.contact h2 {
+    margin-bottom: 10px;
+    color: #3b2a1a;
+}
+
+.contact p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+
+.menu {
+    max-width: 1100px;
+    margin: 5rem auto;
+    text-align: center;
+    color: #2e1c0f;
+}
+
+.menu h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #3b2a1a;
+}
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+.gerecht {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.gerecht:hover {
+    transform: scale(1.03);
+}
+
+.gerecht img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gerecht h2 {
+    margin-top: 15px;
+    font-size: 24px;
+    color: #3b2a1a;
+}
+
+.gerecht p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.prijs {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #5a3e1b;
+}
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.menu {
+    display: grid;
+    gap: 2rem;
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+    }
+
+    li {
+        padding: 0.5rem 1rem;
+        background-color: #785934;
+        color: #2e1c0f;
+    }
+
+    li[aria-current] {
+        background-color: #503a1f;
+        color: #e2ac86;
+    }
+           
+
+    a {
+        text-decoration: none;
+        color: currentColor;
+    }
+
+}
+
+
+

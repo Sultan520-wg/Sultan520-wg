@@ -1,0 +1,67 @@
+{% load static %}
+<<<<<<< HEAD
+<!doctype html>
+<html>
+  <head>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{% static 'vragenlijst/style.css' %}"
+    />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <div class="question-card">
+        <h2 class="question-text">{{ vraag.question_text }}</h2>
+=======
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Valpreventie Test</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Welkom bij de Valpreventie Test</h1>
+    <p>Klik op de knop hieronder om te beginnen.</p>
+>>>>>>> 22104d4f53c509bc5bdf8a0a51a753922e7d6d7d
+
+    <a href="{% url 'vraag' vraag_id=1 %}" class="start-button">Start de test</a>
+</div>
+
+<<<<<<< HEAD
+          <div class="choices-container">
+            {% for choice in vraag.choice_set.all %}
+            <div class="choice-item">
+              <input
+                type="radio"
+                id="choice{{ choice.id }}"
+                name="keuze"
+                value="{{ choice.id }}"
+                class="hidden-radio"
+                required
+              />
+              <label for="choice{{ choice.id }}" class="choice-button">
+                {{ choice.choice_text }}
+              </label>
+            </div>
+            {% endfor %}
+          </div>
+          <div class="button-container">
+            <button type="submit" class="next-button">
+              {% if volgende_vraag %} Volgende vraag {% else %} Bekijk mijn
+              resultaat {% endif %}
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+=======
+
+</body>
+</html>
+>>>>>>> 22104d4f53c509bc5bdf8a0a51a753922e7d6d7d

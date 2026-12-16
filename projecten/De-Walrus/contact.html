@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Contact - De Walrus</title>
+  </head>
+
+  <html lang="nl">
+    <head>
+      <meta charset="UTF-8" />
+      <title>Contact - De Walrus</title>
+      <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+      <header>
+        <nav>
+          <button onclick="location.href = 'index.html'">Home🏠</button>
+          <button onclick="location.href = 'over.html'">Over ons🙋</button>
+          <button onclick="location.href = 'reserveren.html'">
+            Reserveren🤳
+          </button>
+          <button onclick="location.href = 'contact.html'">Contact📞</button>
+          <button onclick="location.href = 'menu.php'">Menu🍱🍔</button>
+          <button onclick="location.href = ' Arrangementen.html '">
+            Arrangementen⛵
+          </button>
+          <button onclick="location.href = 'Werken Bij Ons.html'">
+            Werken👨‍🍳
+          </button>
+          <button onclick="location.href = 'zakelijk.html'">Zakelijk👔</button>
+        </nav>
+        <a href="index.html">
+          <img
+            src="img/Mistinguett.jpg"
+            alt="restaurant logo"
+            width="60"
+            height="60"
+        /></a>
+      </header>
+      <style>
+        #bedankt {
+          display: none;
+          color: green;
+          font-weight: bold;
+          margin-top: 10px;
+        }
+        form:valid + #bedankt {
+          display: block;
+        }
+        form:invalid button {
+          opacity: 0.5;
+          cursor: not-allowed;
+          pointer-events: none;
+        }
+      </style>
+      <section class="contact">
+        <h1>Contact</h1>
+
+        <p class="contact-info">
+          Heeft u vragen, opmerkingen of speciale verzoeken? Neem gerust contact
+          met ons op. Wij helpen u graag verder.
+        </p>
+
+        <form action="opslaan_berichten.php" method="POST">
+          <label for="naam">Naam</label>
+          <input
+            id="naam"
+            type="text"
+            name="naam"
+            placeholder="Uw naam"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="Uw email"
+            required
+          />
+
+          <label for="bericht" required>Bericht</label>
+          <textarea
+            id="bericht"
+            rows="5"
+            name="bericht"
+            placeholder="Uw bericht"
+            required
+          ></textarea>
+
+          <button type="submit">Verstuur bericht</button>
+        </form>
+        <div id="bedankt">
+          ✅ Alles is ingevuld! Klik op de knop om te verzenden.
+        </div>
+        <div class="contact-details">
+          <h2>Onze gegevens</h2>
+          <address>
+            <p>📍 Adres: jancko dawamastraat 30,Leeuwarden</p>
+          </address>
+          <address>
+            <p>📍 Adres: Marktstraat 12,Sneek</p>
+          </address>
+          <p>📞 Telefoon: <a href="tel:0515‑123456">0515‑123456</a></p>
+          <p>
+            📧 Email:<a
+              href="mailto:demo@example.invalid?subject=Vraag%20over%20restaurant"
+              >demo@example.invalid</a
+            >
+          </p>
+          <p>🕑Wij zijn elke dag beschikbaar van 11:00 tot 01:00</p>
+        </div>
+      </section>
+    </body>
+  </html>
+</html>
